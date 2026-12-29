@@ -1,0 +1,4 @@
+interface:
+  display_name: "Institutional Key Levels"
+  short_description: "Prior-session levels and volume profile"
+  default_prompt: "Analyze the next session for an NSE stock using $institutional-key-levels."
