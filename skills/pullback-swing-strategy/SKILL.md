@@ -1,6 +1,6 @@
 ---
 name: pullback-swing-strategy
-description: Evaluate NSE/BSE stocks and watchlists using Pullback Structure (P). Use for 52-week high pullback checks, ATR stops and targets, EMA trailing, position sizing, or Python and Streamlit PMS integration.
+description: Evaluate NSE/BSE stocks and watchlists using Pullback Structure (P). Use for 52-week high pullback checks, ATR stops and targets, EMA trailing, position sizing, or integration into Python or Streamlit applications.
 ---
 
 # Pullback Swing Strategy
