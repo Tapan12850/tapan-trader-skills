@@ -1,0 +1,15 @@
+{
+  "name": "tapan-trader-skills",
+  "description": "Analyze Indian equities using prior-session key levels and pullback swing setups.",
+  "owner": {
+    "name": "Tapan12850"
+  },
+  "plugins": [
+    {
+      "name": "tapan-trader-skills",
+      "description": "Analyze Indian equities using prior-session key levels and pullback swing setups.",
+      "source": "./",
+      "category": "finance"
+    }
+  ]
+}
