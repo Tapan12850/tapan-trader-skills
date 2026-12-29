@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pullback Swing Strategy"
+  short_description: "52-week high pullbacks and ATR risk"
+  default_prompt: "Evaluate an NSE stock for a pullback swing setup using $pullback-swing-strategy."
