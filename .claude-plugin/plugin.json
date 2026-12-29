@@ -3,5 +3,5 @@
   "version": "1.0.0",
   "description": "Analyze Indian equities using prior-session key levels and pullback swing setups.",
   "repository": "https://github.com/Tapan12850/tapan-trader-skills",
-  "skills": "./skills/"
+  "skills": "./"
 }
