@@ -1,4 +1,4 @@
-# Tapan Trade Skills
+# Tapan Trader Skills
 
 Agent skills for analyzing Indian equities on the NSE and BSE.
 
@@ -7,10 +7,10 @@ Agent skills for analyzing Indian equities on the NSE and BSE.
 From your project directory, run this command to install both skills for Codex and Claude Code. Requires Node.js 22.20 or later.
 
 ```sh
-npx skills add Tapan12850/tapan-trade-skills --agent codex claude-code --skill '*' --copy --yes
+npx skills add Tapan12850/tapan-trader-skills --agent codex claude-code --skill '*' --copy --yes
 ```
 
-For GitHub SSH, substitute `git@github.com:Tapan12850/tapan-trade-skills.git` for `Tapan12850/tapan-trade-skills` after [setting up SSH access](https://docs.github.com/en/authentication/connecting-to-github-with-ssh).
+For GitHub SSH, substitute `git@github.com:Tapan12850/tapan-trader-skills.git` for `Tapan12850/tapan-trader-skills` after [setting up SSH access](https://docs.github.com/en/authentication/connecting-to-github-with-ssh).
 
 ## Skills
 
